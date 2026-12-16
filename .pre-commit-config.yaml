@@ -1,0 +1,31 @@
+repos:
+  - repo: local
+    hooks:
+      - id: gitleaks
+        name: gitleaks
+        language: unsupported
+        entry: nix run --inputs-from . nixpkgs#gitleaks -- git --pre-commit --staged --redact --no-banner
+        pass_filenames: false
+        always_run: true
+      - id: denylist
+        name: denylisted words
+        language: unsupported_script
+        entry: scripts/check-denylist.sh
+        pass_filenames: false
+        always_run: true
+      - id: no-mkforce
+        name: no mkForce
+        language: pygrep
+        entry: mkForce
+        files: \.nix$
+      - id: statix
+        name: statix
+        language: unsupported
+        entry: nix run --inputs-from . nixpkgs#statix -- check .
+        pass_filenames: false
+        files: \.nix$
+      - id: deadnix
+        name: deadnix
+        language: unsupported
+        entry: nix run --inputs-from . nixpkgs#deadnix -- --fail
+        files: \.nix$

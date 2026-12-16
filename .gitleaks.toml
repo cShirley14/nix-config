@@ -1,0 +1,7 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "VSCodium keybinding names, not API keys"
+paths = ['''modules/home/features/vscode\.nix''']
+regexes = ['''"key" = "[^"]+";''']

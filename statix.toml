@@ -1,0 +1,2 @@
+# Dotted keys (`my.a.enable = …; my.b.enable = …;`) are the NixOS module style.
+disabled = [ "repeated_keys" ]
