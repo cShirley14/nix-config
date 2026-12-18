@@ -1,0 +1,59 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="public-uml" name="nix-config components">
+    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1020" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="up" value="Upstream" style="shape=folder;tabWidth=110;tabHeight=32;tabPosition=left;whiteSpace=wrap;verticalAlign=top;align=left;spacingLeft=8;spacingTop=3;fontStyle=1;fontSize=15;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="280" y="20" width="700" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="u1" value="nixpkgs" style="rounded=0;align=left;spacingLeft=10;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#666666;fontColor=#1a1a1a;fontSize=14;" vertex="1" parent="up"><mxGeometry x="20" y="50" width="150" height="46" as="geometry"/></mxCell>
+        <mxCell id="u1_i" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="u1"><mxGeometry x="120" y="8" width="22" height="16" as="geometry"/></mxCell>
+        <mxCell id="u2" value="home-manager" style="rounded=0;align=left;spacingLeft=10;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#666666;fontColor=#1a1a1a;fontSize=14;" vertex="1" parent="up"><mxGeometry x="190" y="50" width="150" height="46" as="geometry"/></mxCell>
+        <mxCell id="u2_i" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="u2"><mxGeometry x="120" y="8" width="22" height="16" as="geometry"/></mxCell>
+        <mxCell id="u3" value="catppuccin" style="rounded=0;align=left;spacingLeft=10;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#666666;fontColor=#1a1a1a;fontSize=14;" vertex="1" parent="up"><mxGeometry x="360" y="50" width="150" height="46" as="geometry"/></mxCell>
+        <mxCell id="u3_i" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="u3"><mxGeometry x="120" y="8" width="22" height="16" as="geometry"/></mxCell>
+        <mxCell id="u4" value="nix-vscode-extensions" style="rounded=0;align=left;spacingLeft=10;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#666666;fontColor=#1a1a1a;fontSize=14;" vertex="1" parent="up"><mxGeometry x="530" y="50" width="150" height="46" as="geometry"/></mxCell>
+        <mxCell id="u4_i" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="u4"><mxGeometry x="120" y="8" width="22" height="16" as="geometry"/></mxCell>
+
+        <mxCell id="nc" value="nix-config" style="shape=folder;tabWidth=110;tabHeight=32;tabPosition=left;whiteSpace=wrap;verticalAlign=top;align=left;spacingLeft=8;spacingTop=3;fontStyle=1;fontSize=15;fillColor=#d5e8d4;strokeColor=#82b366;fontColor=#1a1a1a;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="210" width="520" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="m1" value="nixosModules.default&#xa;the system" style="rounded=0;align=left;spacingLeft=10;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#82b366;fontColor=#1a1a1a;fontSize=14;" vertex="1" parent="nc"><mxGeometry x="15" y="50" width="250" height="60" as="geometry"/></mxCell>
+        <mxCell id="m1_i" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#ffffff;strokeColor=#82b366;" vertex="1" parent="m1"><mxGeometry x="220" y="8" width="22" height="16" as="geometry"/></mxCell>
+        <mxCell id="m2" value="nixosModules.home&#xa;your user tools" style="rounded=0;align=left;spacingLeft=10;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#82b366;fontColor=#1a1a1a;fontSize=14;" vertex="1" parent="nc"><mxGeometry x="15" y="125" width="250" height="60" as="geometry"/></mxCell>
+        <mxCell id="m2_i" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#ffffff;strokeColor=#82b366;" vertex="1" parent="m2"><mxGeometry x="220" y="8" width="22" height="16" as="geometry"/></mxCell>
+
+        <mxCell id="cls" value="my.*.enable" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;horizontal=1;fillColor=#ffffff;strokeColor=#82b366;fontColor=#1a1a1a;fontSize=14;collapsible=0;" vertex="1" parent="nc">
+          <mxGeometry x="290" y="40" width="210" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="cl1" value="+ cloud : bool = false" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="cls"><mxGeometry y="28" width="210" height="18" as="geometry"/></mxCell>
+        <mxCell id="cl2" value="+ desktop : bool = false" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="cls"><mxGeometry y="46" width="210" height="18" as="geometry"/></mxCell>
+        <mxCell id="cl3" value="+ dev-base : bool = false" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="cls"><mxGeometry y="64" width="210" height="18" as="geometry"/></mxCell>
+        <mxCell id="cl4" value="+ fonts : bool = false" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="cls"><mxGeometry y="82" width="210" height="18" as="geometry"/></mxCell>
+        <mxCell id="cl5" value="+ kubernetes : bool = false" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="cls"><mxGeometry y="100" width="210" height="18" as="geometry"/></mxCell>
+        <mxCell id="cl6" value="+ nix-tools : bool = false" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="cls"><mxGeometry y="118" width="210" height="18" as="geometry"/></mxCell>
+        <mxCell id="cl7" value="+ update-system : bool = false" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="cls"><mxGeometry y="136" width="210" height="18" as="geometry"/></mxCell>
+
+        <mxCell id="yf" value="Your flake" style="shape=folder;tabWidth=110;tabHeight=32;tabPosition=left;whiteSpace=wrap;verticalAlign=top;align=left;spacingLeft=8;spacingTop=3;fontStyle=1;fontSize=15;fillColor=#ffe6cc;strokeColor=#d79b00;fontColor=#1a1a1a;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="640" y="210" width="340" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="h1" value="host&#xa;username, hardware" style="rounded=0;align=left;spacingLeft=10;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#d79b00;fontColor=#1a1a1a;fontSize=14;" vertex="1" parent="yf"><mxGeometry x="20" y="50" width="300" height="60" as="geometry"/></mxCell>
+        <mxCell id="h1_i" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#ffffff;strokeColor=#d79b00;" vertex="1" parent="h1"><mxGeometry x="270" y="8" width="22" height="16" as="geometry"/></mxCell>
+        <mxCell id="h2" value="my.desktop.enable = true&#xa;my.dev-base.enable = true" style="shape=note;size=14;whiteSpace=wrap;fillColor=#fffbe6;strokeColor=#d79b00;fontColor=#1a1a1a;fontSize=13;align=left;spacingLeft=8;" vertex="1" parent="yf"><mxGeometry x="20" y="130" width="300" height="56" as="geometry"/></mxCell>
+
+        <mxCell id="sys" value="NixOS system" style="rounded=0;align=left;spacingLeft=10;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#1a1a1a;fontSize=16;fontStyle=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="640" y="480" width="340" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="sys_i" value="" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#ffffff;strokeColor=#6c8ebf;" vertex="1" parent="sys"><mxGeometry x="310" y="8" width="22" height="16" as="geometry"/></mxCell>
+
+        <mxCell id="d1" value="«import»" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;strokeWidth=2;fontSize=14;labelBackgroundColor=default;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="yf" target="nc"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="d2" value="«pins»" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;strokeWidth=2;fontSize=14;labelBackgroundColor=default;exitPerimeter=0;exitX=0.47;exitY=0.152;entryX=0.743;entryY=1;" edge="1" parent="1" source="yf" target="up"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="d3" value="«follows»" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;strokeWidth=2;fontSize=14;labelBackgroundColor=default;exitPerimeter=0;exitX=0.6;exitY=0.152;entryX=0.07;entryY=1;" edge="1" parent="1" source="nc" target="up"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="d4" value="«built from»" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=open;endFill=0;strokeWidth=2;fontSize=14;labelBackgroundColor=default;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="sys" target="yf"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="d5" value="" style="edgeStyle=orthogonalEdgeStyle;dashed=1;endArrow=none;strokeWidth=1;" edge="1" parent="1" source="h2" target="h1"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
