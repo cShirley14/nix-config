@@ -45,7 +45,5 @@
           };
       };
       formatter.${system} = pkgs.nixfmt;
-
-      packages.${system}.update-system = pkgs.callPackage ./pkgs/update-system { };
     };
 }
