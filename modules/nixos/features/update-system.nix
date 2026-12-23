@@ -19,7 +19,7 @@
 
         old=$(readlink -f /run/current-system)
         nix flake update --flake "$flake"
-        new=$(nix build --no-link --print-out-path "$flake#nixosConfigurations.$(uname -n).config.system.build.toplevel")
+        new=$(nix build --no-link --print-out-paths "$flake#nixosConfigurations.$(uname -n).config.system.build.toplevel")
 
         nvd diff "$old" "$new"
         read -r -p "Switch? [y/N] " answer
